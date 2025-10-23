@@ -2,7 +2,7 @@
 
 Buscador de GIFs construido con React que consume la API de Giphy. Permite añadir categorías, obtener resultados en tiempo real y visualizar las imágenes en una grilla responsiva.
 
-> Proyecto creado con Vite y con pruebas unitarias usando Jest + Testing Library.
+> Proyecto creado con Vite
 
 ---
 
@@ -21,12 +21,6 @@ Buscador de GIFs construido con React que consume la API de Giphy. Permite añad
 
 - React 18 (componentes funcionales y hooks)
 - Vite 5 (+ @vitejs/plugin-react)
-- Jest 29 (jest-environment-jsdom)
-- React Testing Library 16 y DOM Testing Library
-- Babel (presets: env y react)
-- ESLint (plugins: react, react-hooks, react-refresh)
-- PropTypes para validación de props
-- whatwg-fetch para habilitar fetch en el entorno de pruebas
 
 ---
 
@@ -35,7 +29,6 @@ Buscador de GIFs construido con React que consume la API de Giphy. Permite añad
 - dev: levanta el servidor de desarrollo de Vite
 - build: genera el build de producción
 - preview: sirve el build de producción localmente
-- test: ejecuta Jest en modo watchAll
 - lint: corre ESLint con reglas para JS/JSX
 
 ---
@@ -69,12 +62,6 @@ Buscador de GIFs construido con React que consume la API de Giphy. Permite añad
 - Renderizado de listas y uso correcto de keys
 - Consumo de APIs REST con fetch y transformación de respuestas
 - Validación de props con PropTypes
-- Pruebas:
-	- Render, consultas por rol/texto y eventos con Testing Library
-	- Mock de hooks con jest.mock
-	- renderHook y waitFor para probar hooks asíncronos
-	- Snapshot testing
-	- Pruebas de helpers puros (getGifs)
 
 ---
 
@@ -106,13 +93,6 @@ Opcional:
 
 ---
 
-## ✅ Pruebas
-
-- Ejecutar pruebas en modo observación:
-	- npm run test
-
-Cobertura y configuraciones adicionales se pueden extender en Jest según se requiera. El entorno de pruebas usa jsdom y habilita fetch mediante `jest.setup.js`.
-
 ---
 
 ## 🏗️ Build y despliegue
@@ -141,10 +121,6 @@ Despliegue en GitHub Pages (opcional):
 
 - React: https://react.dev/
 - Vite: https://vitejs.dev/
-- Testing Library: https://testing-library.com/docs/react-testing-library/intro/
-- Jest: https://jestjs.io/
 - Giphy API: https://developers.giphy.com/
 
 ---
-
-Hecho con cariño por Carlos Arias durante el aprendizaje de React.
