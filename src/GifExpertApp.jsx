@@ -3,7 +3,7 @@ import { AddCategory, GifGrid } from "./components";
 
 export const GifExpertApp = () => {
 
-  const [ categories, setCategories ] = useState(['fortnite']);
+  const [ categories, setCategories ] = useState(['']);
 
   const onAddCategory = ( newCategory ) => {
 
