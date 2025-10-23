@@ -13,7 +13,6 @@ Buscador de GIFs construido con React que consume la API de Giphy. Permite añad
 - Indicador de carga mientras llegan los resultados
 - Renderizado de listas con keys estables y tarjetas con imagen y título
 - Arquitectura simple con componentes y un custom hook reutilizable
-- Pruebas unitarias de componentes, hooks y helpers
 
 ---
 
